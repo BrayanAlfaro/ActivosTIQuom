@@ -1,0 +1,6 @@
+@ActivosTI_HostAddress = http://localhost:5145
+
+GET {{ActivosTI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
